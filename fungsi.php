@@ -23,7 +23,9 @@ function hitung_denda($tgl_batas, $tgl_kembali) {
 }
 
 // format angka jadi rupiah
-
+function rupiah($angka) {
+    return "Rp " . number_format($angka, 0, ',', '.');
+}
 
 // function cek_stok($id_alat) {
 //     global $conn;
