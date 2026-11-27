@@ -52,7 +52,7 @@ while ($r = mysqli_fetch_assoc($q)) {
 </nav>
 
 <div class="container mt-4">
-    <h3>Sistem Peminjman Alat Laboratorium</h3>
+    <h3>Sistem Peminjaman Alat Laboratorium</h3>
     <p class="text-muted">Laboratorium Teknik Komputer</p>
 
     <div class="row">
