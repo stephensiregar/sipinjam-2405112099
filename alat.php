@@ -68,7 +68,7 @@ $data = mysqli_query($conn, "SELECT * FROM alat WHERE nama LIKE '$cari%' ORDER B
                 <th>Nama Alat</th>
                 <th>Kategori</th>
                 <th>Stok</th>
-                <th>Kondsi</th>
+                <th>Kondisi</th>
                 <th>Aksi</th>
             </tr>
         </thead>
