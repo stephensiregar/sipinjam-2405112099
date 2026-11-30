@@ -53,7 +53,7 @@ while ($r = mysqli_fetch_assoc($q)) {
 
 <div class="container mt-4">
     <h3>Sistem Peminjaman Alat Laboratorium</h3>
-    <p class="text-muted">Laboratorium Teknik Komputer</p>
+   <p class="text-muted">Laboratorium Teknik Komputer Jam layanan 08.00-16.00 WIB</p>
 
     <div class="row">
         <div class="col-md-4">
