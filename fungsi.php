@@ -1,7 +1,7 @@
 <?php
 // fungsi-fungsi bantu SiPinjam
 
-define('DENDA_PER_HARI', 3000);
+define('DENDA_PER_HARI', 5000);
 
 // ubah tanggal 2024-08-17 jadi 17 Agustus 2024
 function format_tanggal($tgl) {
